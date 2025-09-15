@@ -15,11 +15,6 @@ Using MySQL queries, I explored overall monthly sales, identified the top 5 high
 - Clear rise in sales during the festive season  
 - Recommendation: increase promotions in low months and prepare stock in high months  
 
- How to Run
-1. Import the `sales_data` table into MySQL  
-2. Run the queries in `sales_trend_analysis.sql`  
-3. Review the results to see monthly sales trends  
-
 ---
 
 This analysis helps businesses understand when customers buy the most, so they can plan better discounts, campaigns, and stock management.
